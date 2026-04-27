@@ -1,0 +1,300 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-family: 'Ysabeau Infant', sans-serif;
+}
+
+
+.video {
+    background-color: #222;
+    width: 100%;
+    padding: 0;
+    
+}
+
+.video video {
+    position: relative;
+
+    width: 100%;
+}
+
+
+.banner {
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    font-family: 'Ysabeau Infant';
+    
+}
+
+.banner img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 5px solid #5FBF3A;
+    object-fit: cover;
+}
+
+.banner h2 {
+    color: #fff;
+    font-size: 2.8rem;
+    text-shadow: 10px 10px 10px #111;
+    text-align: center;
+}
+
+.banner h2:first-letter {
+    border-bottom: 3px solid #96c318;
+}
+
+.banner h2 {
+    position: relative;
+    margin: 10px 0 20px;
+}
+
+.banner h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    width: 100%;
+    height: 8px;
+    background: yellow;
+    z-index: -1;
+    border-bottom: 1px solid red;
+}
+
+.banner .links-container  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    
+}
+
+.banner .links-container  a {
+    text-decoration: none;
+    color: #fff;
+    padding: 0.8rem;
+    border-radius: 8px;
+    background-color: #0200006e;
+    width: 100%;
+    max-width: 100%;
+    padding-left: 15rem;
+    padding-right: 15rem;
+    font-size: 2rem;
+    font-weight: bold;
+
+    transition: background-color 0.3s;
+}
+
+.banner #youtube::before {
+    content: "";
+    background-image: url('assets/youtube.png');
+    padding: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 0 1rem;
+}
+
+.banner #instagram::before {
+    content: "";
+    background-image: url('assets/instagram.png');
+    padding: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 0 1rem;
+} 
+
+.banner #facebook::before {
+    content: "";
+    background-image: url('assets/facebook.png');
+    padding: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 0 1rem;
+}
+
+.banner #twitter::before {
+    content: "";
+    background-image: url('assets/twitter.png');
+    padding: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 0 1rem;
+} 
+
+.banner #twitch::before {
+    content: "";
+    background-image: url('assets/twitch.png');
+    padding: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 0 1rem;
+}
+
+.banner .links-container  a::before {
+    
+}
+
+
+.banner .links-container  a:hover {
+    background-color: #fff;
+    color: #222;
+}
+
+.estatisticas {
+    background-image: url('assets/imagem-de-fundo.jpg');
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: 'Montserrat';
+}
+
+
+
+.container2 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+}
+
+.container2 h2 {
+    color: #fff;
+    text-shadow: 10px 10px 10px #222;
+    font-size: 2.8rem;
+}
+
+.container2 table{
+    margin: 0 auto;
+    text-align: center;
+    width: 70%;
+    max-width: 80%;
+}
+.container2 h2 {
+    margin: 3rem auto;
+}
+
+.container2 table thead tr{
+    background-color: #0200006e;
+    color: #fff;
+    border-radius: 8px;
+}
+
+
+
+.container2 table thead th {
+    padding: 2rem;
+    
+}
+
+.container2 tbody tr td {
+    padding: 2rem;
+}
+
+.container2 tbody tr:nth-child(odd) {
+    background-color: white;
+    color: #222;
+}
+
+.container2 tbody tr:nth-child(even) {
+    background-color: #0200006e;
+    color: #fff;
+}
+
+tbody tr #Brasil::before {
+    content: "";
+    background-image: url('assets/cbf.png');
+    padding: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 1rem 1rem;
+} 
+
+tbody tr #Santos::before {
+    content: "";
+    background-image: url('assets/santos.png');
+    padding: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 1rem 1rem;
+} 
+
+tbody tr #Barcelona::before {
+    content: "";
+    background-image: url('assets/barcelona.png');
+    padding: 1rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 1rem 1rem;
+}
+
+tbody tr #PSG::before {
+    content: "";
+    background-image: url('assets/psg.png');
+    padding: 1.3rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 1rem 1rem;
+}
+
+
+tbody tr #Al-Hilal::before {
+    content: "";
+    background-image: url('assets/alhilal.png');
+    padding: 1.3rem;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin: 1rem 1rem;
+}
+
+/* Fonte principal do banner -> Montserrat / Fonte secundária da tabela -> Isabeau */
+
+
+
+/* Paleta de Cores do Projeto 
+
+
+    #fff - Cor de texto Banner e Tabela
+    #ffffffcc - Cor da tabela ímpar
+    #000000 - Sombra de texto Banner e Tabela
+    #000000cc - Cor da tabela par
+    #0200006e - Background-color dos links do banner
+    #ffdf00 - Logo foto banner 
+    #009c3b - Logo foto banner
+
+
+*/
+
+/* Largura e altura do banner - width: 100% / height: 100vh */
+
+/* Imagem do perfil do banner -  imagem de perfil da Seção Banner terá largura e altura de 200px e ficará espaçada a 20px (gap) do título. */
+
+/*Container dos links terá largura de 786px */
+
